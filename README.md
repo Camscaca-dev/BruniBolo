@@ -40,7 +40,7 @@ This repository holds the **project documentation**. The application source code
 - [ ] Website development *(in progress)*
 
 ## 👩‍💻 Authors
-[Your names] · [GitHub](https://github.com/Camscaca-dev)
+Camila Moreno da Silva & Bruna de Souza Carvalho Vieira · [GitHub](https://github.com/Camscaca-dev)
 
 ---
 <p align="center">Made with 💖 and a lot of lines of code.</p>
